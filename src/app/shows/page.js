@@ -1,5 +1,5 @@
 
 
-export default function Videos() {
+export default function Shows() {
 
 }
