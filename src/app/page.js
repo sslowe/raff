@@ -15,7 +15,7 @@ export default async function Home() {
             }
         }
      */
-    const res = await fetch('https://zo79hgwj.api.sanity.io/v2021-10-21/data/query/production?query=*%5B_type%3D%3D%27music%27%5D+%7B%0A++++%27songs%27%3A+songs%5B%5D+%7B%0A++++++link%2C%0A++++++title%2C%0A++++++%27image%27%3A+%7B%0A++++++++%27url%27%3A+image.image.asset-%3Eurl%2C%0A++++++++%27alt%27%3A+image.image.alt%2C%0A++++++++%27placeholder%27%3A+image.image.asset-%3Emetadata.lqip%0A++++++%7D%0A++++%7D%0A%7D')
+    const res = await fetch('https://zo79hgwj.api.sanity.io/v2021-10-21/data/query/production?query=*%5B_type%3D%3D%27music%27%5D+%7B%0A++++%27songs%27%3A+songs%5B%5D+%7B%0A++++++link%2C%0A++++++title%2C%0A++++++%27image%27%3A+%7B%0A++++++++%27url%27%3A+image.image.asset-%3Eurl%2C%0A++++++++%27alt%27%3A+image.image.alt%2C%0A++++++++%27placeholder%27%3A+image.image.asset-%3Emetadata.lqip%0A++++++%7D%0A++++%7D%0A%7D', { next: { tags: ['music'] }})
     const json = await res.json()
     console.log(json)
     const data = json.result[0]

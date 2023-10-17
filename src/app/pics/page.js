@@ -11,7 +11,7 @@ export default async function Pics() {
             }
         }
      */
-    const res = await fetch('https://zo79hgwj.api.sanity.io/v2021-10-21/data/query/production?query=*%5B_type%3D%3D%27pics%27%5D+%7B%0A++++%22images%22%3A+images%5B%5D%7B%0A++++++%22placeholder%22%3A+image.asset-%3Emetadata.lqip%2C%0A++++++%22url%22%3A+image.asset-%3Eurl%2C%0A++++++%27alt%27%3A+image.alt%0A++++%7D%0A%7D')
+    const res = await fetch('https://zo79hgwj.api.sanity.io/v2021-10-21/data/query/production?query=*%5B_type%3D%3D%27pics%27%5D+%7B%0A++++%22images%22%3A+images%5B%5D%7B%0A++++++%22placeholder%22%3A+image.asset-%3Emetadata.lqip%2C%0A++++++%22url%22%3A+image.asset-%3Eurl%2C%0A++++++%27alt%27%3A+image.alt%0A++++%7D%0A%7D', { next: { tags: ['pics'] }})
     const json = await res.json()
     const data = json.result[0]
 
