@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RAFF WORLD</title>
+  <meta name="description" content=" ">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content=" ">
+  <meta property="og:title" content="RAFF WORLD">
+  <meta property="og:description" content=" ">
+  <meta property="og:image" content="Images/card_preview_screenshot.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content=" ">
+  <meta property="twitter:title" content="RAFF WORLD">
+  <meta property="twitter:description" content=" ">
+  <meta property="twitter:image" content="Images/card_preview_screenshot.jpg">
+  <link rel="icon" href="Images/favicon2.png">
+  <link rel="apple-touch-icon" href="Images/favicon2.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="interface-container">
+    <video autoplay muted loop id="myVideo">
+      <source src="Images/site background animation 2 - with grain.webm" type="video/webm">
+      <source src="Images/site background animation 2 - with grain.mp4" type="video/mp4">
+    </video>
+    <div class="interface">
+      <img class="logo lazy" src="Images/Raffaella_logo_21.png">
+      <div class="interface-box">
+
+        <nav class="sidebar">
+          <div class="button first-button" id="button-music">
+            <img class="button-image" src="Images/button_p.png">
+            <span class="button-text">Music</span>
+          </div>
+          <div style="display: none;" id="mobile-music-box">
+            <div class="mobile-content-box">
+              <div class="arrow-left" id="arrowleft-music">
+                <img height="auto" src="Images/left_arrow_p.png">
+              </div>
+              <div class="card-container js-card-container">
+                <a class="song-link" href="https://raffaella.lnk.to/moyd">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/moyd.webp" type="image/webp">
+                      <source srcset="Images/Covers/moyd.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/moyd.webp">
+                    </picture>
+                    <div class="song-title smaller-title">Man of Your Dreams (ft. Samia)</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://raffaella.lnk.to/liveraffloveact2">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/ep_act2.webp" type="image/webp">
+                      <source srcset="Images/Covers/ep_act2.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/ep_act2.webp">
+                    </picture>
+                    <div class="song-title small-title">LIVE, RAFF, LOVE (Act II)</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://raffaella.lnk.to/LIVERAFFLOVEActI">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/Raffaella_LiveRaffLove_DigitalCover.webp" type="image/webp">
+                      <source srcset="Images/Covers/Raffaella_LiveRaffLove_DigitalCover.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/Raffaella_LiveRaffLove_DigitalCover.webp">
+                    </picture>
+                    <div class="song-title small-title">LIVE, RAFF, LOVE (Act I)</div>
+                  </div>
+                </a>
+                <a class="song-link" href="http://raffaella.lnk.to/buick">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/Raffaella_SingleCover_Buick.webp" type="image/webp">
+                      <source srcset="Images/Covers/Raffaella_SingleCover_Buick.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/Raffaella_SingleCover_Buick.webp">
+                    </picture>
+                    <div class="song-title">Buick</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://raffaella.lnk.to/BLONDE">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/blonde_cover.webp" type="image/webp">
+                      <source srcset="Images/Covers/blonde_cover.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/blonde_cover.webp">
+                    </picture>
+                    <div class="song-title">Blonde</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://smarturl.it/RaffaellaBardot">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/Raffaella+Bardot+3000x3000.webp" type="image/webp">
+                      <source srcset="Images/Covers/Raffaella+Bardot+3000x3000.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/Raffaella+Bardot+3000x3000.webp">
+                    </picture>
+                    <div class="song-title">Bardot</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://smarturl.it/sororicide">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/RAFFAELLA+SORORICIDE+SINGLE+COVER.webp" type="image/webp">
+                      <source srcset="Images/Covers/RAFFAELLA+SORORICIDE+SINGLE+COVER.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/RAFFAELLA+SORORICIDE+SINGLE+COVER.webp">
+                    </picture>
+                    <div class="song-title">Sororicide</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://smarturl.it/RaffaellaBruceWillis">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/Bruce+Willis_CharlotteBravinLee.webp" type="image/webp">
+                      <source srcset="Images/Covers/Bruce+Willis_CharlotteBravinLee.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/Bruce+Willis_CharlotteBravinLee.webp">
+                    </picture>
+                    <div class="song-title">Bruce Willis</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://smarturl.it/RaffaellaNASAsFake">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/FINAL_RAF_NASA_3K+(1).webp" type="image/webp">
+                      <source srcset="Images/Covers/FINAL_RAF_NASA_3K+(1).jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/FINAL_RAF_NASA_3K+(1).webp">
+                    </picture>
+                    <div class="song-title">NASA's Fake</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://smarturl.it/RaffaellaHellYeah">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/IMG_9025+(1).webp" type="image/webp">
+                      <source srcset="Images/Covers/IMG_9025+(1).jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/IMG_9025+(1).webp">
+                    </picture>
+                    <div class="song-title">Hell Yeah</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://smarturl.it/RaffaellaBalaclava">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/MT_RAFF_BALACLAVA+(1)+(1).webp" type="image/webp">
+                      <source srcset="Images/Covers/MT_RAFF_BALACLAVA+(1)+(1).jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/MT_RAFF_BALACLAVA+(1)+(1).webp">
+                    </picture>
+                    <div class="song-title">Balaclava</div>
+                  </div>
+                </a>
+                <a class="song-link" href="https://smarturl.it/RaffaellaBallerinaEP">
+                  <div class="music-card js-music-card-mobile">
+                    <picture>
+                      <source srcset="Images/Covers/RAFF_BALLERINA02.webp" type="image/webp">
+                      <source srcset="Images/Covers/RAFF_BALLERINA02.jpg" type="image/jpeg">
+                      <img class="lazy cover" src="Images/Covers/RAFF_BALLERINA02.webp">
+                    </picture>
+                    <div class="song-title">The Ballerina EP</div>
+                  </div>
+                </a>
+              </div>
+              <div class="arrow-right" id="arrowright-music">
+                <img height="auto" src="Images/right_arrow_p.png">
+              </div>
+            </div>
+          </div>
+          <div class="button" id="button-video">
+            <img class="button-image" src="Images/button_p.png">
+            <span class="button-text">Videos</span>
+          </div>
+          <div style="display: none;" id="mobile-video-box">
+            <div class="mobile-video-box">
+              <iframe class="video first-video" src="https://www.youtube.com/embed/MqdHdZKt_qg?si=yl1V5GXJMBoqqA2J"
+              title="YouTube video player" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+              <iframe class="video" src="https://www.youtube.com/embed/H0FPUF6B5R0"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+              <iframe class="video" src="https://www.youtube.com/embed/EZDn29vxC3E" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+              <iframe class="video" src="https://www.youtube.com/embed/YPcslXsI0-0" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+              <iframe class="video" src="https://www.youtube.com/embed/nElwhAhPhE0" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+              <iframe class="video" src="https://www.youtube.com/embed/JOnHvMzVSfo" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+              <iframe class="video" src="https://www.youtube.com/embed/OEMFMy_1cV4" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+              <iframe class="video last-video" src="https://www.youtube.com/embed/uljS_qtcYiE"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+          <div class="button" id="button-pics">
+            <img class="button-image" src="Images/button_p.png">
+            <span class="button-text pics-text">Pics</span>
+          </div>
+          <div style="display: none;" id="mobile-pics-box">
+            <div class="mobile-content-box pics-box">
+              <div class="card-container js-pics-mobile-container">
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-1.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-1.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-1.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-2.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-2.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-2.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-3.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-3.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-3.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-4.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-4.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-4.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-5.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-5.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-5.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-6.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-6.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-6.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-7.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-7.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-7.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-8.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-8.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-8.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-9.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-9.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-9.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-10.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-10.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-10.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-11.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-11.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-11.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-12.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-13.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-13.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-14.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-14.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-14.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-15.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-15.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-15.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-16.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-16.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-16.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-17.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-17.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-17.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-18.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-18.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-18.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-19.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-19.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-19.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-20.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-20.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-20.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-21.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-21.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-21.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-22.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-22.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-22.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-23.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-23.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-23.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-25.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-25.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-25.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-26.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-26.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-26.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-27.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-27.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-27.webp">
+                  </picture>
+                </div>
+                <div class="pics js-pics-mobile">
+                  <picture>
+                    <source srcset="Images/pics/raff_pic-28.webp" type="image/webp">
+                    <source srcset="Images/pics/raff_pic-28.jpg" type="image/jpeg">
+                    <img class="lazy" src="Images/pics/raff_pic-28.webp">
+                  </picture>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <div class="button" id="button-shows">
+            <img class="button-image" src="Images/button_p.png">
+            <span class="button-text">Shows</span>
+          </div>
+          <div style="display: none;" class="shows-content-box">
+          </div>
+          <div class="button last-button" id="button-merch">
+            <a href="https://merch.ambientinks.com/collections/raffaella">
+              <img class="button-image" src="Images/button_p.png">
+              <span class="button-text">Merch</span>
+            </a>
+          </div>
+        </nav>
+
+
+        <div class="content">
+
+          <h2 class="title">
+            Welcome to my Official Website!
+          </h2>
+
+          <div class="content-box js-content-box">
+            <div class="arrow-left" id="arrowleft-music-desktop">
+              <img width="50px" height="auto" src="Images/left_arrow_p.png">
+            </div>
+            <div class="card-container js-card-container">
+              <a class="song-link" href="https://raffaella.lnk.to/moyd">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/moyd.webp" type="image/webp">
+                    <source srcset="Images/Covers/moyd.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/moyd.webp">
+                  </picture>
+                  <div class="song-title smaller-title">Man of Your Dreams (ft. Samia)</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://raffaella.lnk.to/liveraffloveact2">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/ep_act2.webp" type="image/webp">
+                    <source srcset="Images/Covers/ep_act2.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/ep_act2.webp">
+                  </picture>
+                  <div class="song-title small-title">LIVE, RAFF, LOVE (Act II)</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://raffaella.lnk.to/LIVERAFFLOVEActI">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/Raffaella_LiveRaffLove_DigitalCover.webp" type="image/webp">
+                    <source srcset="Images/Covers/Raffaella_LiveRaffLove_DigitalCover.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/Raffaella_LiveRaffLove_DigitalCover.webp">
+                  </picture>
+                  <div class="song-title small-title">LIVE, RAFF, LOVE (Act I)</div>
+                </div>
+              </a>
+              <a class="song-link" href="http://raffaella.lnk.to/buick">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/Raffaella_SingleCover_Buick.webp" type="image/webp">
+                    <source srcset="Images/Covers/Raffaella_SingleCover_Buick.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/Raffaella_SingleCover_Buick.webp">
+                  </picture>
+                  <div class="song-title">Buick</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://raffaella.lnk.to/BLONDE">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/blonde_cover.webp" type="image/webp">
+                    <source srcset="Images/Covers/blonde_cover.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/Raffaella+Bardot+3000x3000.webp">
+                  </picture>
+                  <div class="song-title">Blonde</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://smarturl.it/RaffaellaBardot">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/Raffaella+Bardot+3000x3000.webp" type="image/webp">
+                    <source srcset="Images/Covers/Raffaella+Bardot+3000x3000.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/Raffaella+Bardot+3000x3000.webp">
+                  </picture>
+                  <div class="song-title">Bardot</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://smarturl.it/sororicide">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/RAFFAELLA+SORORICIDE+SINGLE+COVER.webp" type="image/webp">
+                    <source srcset="Images/Covers/RAFFAELLA+SORORICIDE+SINGLE+COVER.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/RAFFAELLA+SORORICIDE+SINGLE+COVER.webp">
+                  </picture>
+                  <div class="song-title">Sororicide</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://smarturl.it/RaffaellaBruceWillis">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/Bruce+Willis_CharlotteBravinLee.webp" type="image/webp">
+                    <source srcset="Images/Covers/Bruce+Willis_CharlotteBravinLee.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/Bruce+Willis_CharlotteBravinLee.webp">
+                  </picture>
+                  <div class="song-title">Bruce Willis</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://smarturl.it/RaffaellaNASAsFake">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/FINAL_RAF_NASA_3K+(1).webp" type="image/webp">
+                    <source srcset="Images/Covers/FINAL_RAF_NASA_3K+(1).jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/FINAL_RAF_NASA_3K+(1).webp">
+                  </picture>
+                  <div class="song-title">NASA's Fake</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://smarturl.it/RaffaellaHellYeah">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/IMG_9025+(1).webp" type="image/webp">
+                    <source srcset="Images/Covers/IMG_9025+(1).jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/IMG_9025+(1).webp">
+                  </picture>
+                  <div class="song-title">Hell Yeah</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://smarturl.it/RaffaellaBalaclava">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/MT_RAFF_BALACLAVA+(1)+(1).webp" type="image/webp">
+                    <source srcset="Images/Covers/MT_RAFF_BALACLAVA+(1)+(1).jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/MT_RAFF_BALACLAVA+(1)+(1).webp">
+                  </picture>
+                  <div class="song-title">Balaclava</div>
+                </div>
+              </a>
+              <a class="song-link" href="https://smarturl.it/RaffaellaBallerinaEP">
+                <div class="music-card js-music-card">
+                  <picture>
+                    <source srcset="Images/Covers/RAFF_BALLERINA02.webp" type="image/webp">
+                    <source srcset="Images/Covers/RAFF_BALLERINA02.jpg" type="image/jpeg">
+                    <img class="lazy cover" src="Images/Covers/RAFF_BALLERINA02.webp">
+                  </picture>
+                  <div class="song-title">The Ballerina EP</div>
+                </div>
+              </a>
+            </div>
+            <div class="arrow-right" id="arrowright-music-desktop">
+              <img class="lazy" width="50px" height="auto" src="Images/right_arrow_p.png">
+            </div>
+          </div>
+
+          <div class="content-box js-content-box">
+            <div class="arrow-left" id="arrowleft-video">
+              <img width="50px" height="auto" src="Images/left_arrow_p.png">
+            </div>
+            <div class="card-container js-card-container">
+              <div class="video-card js-video-card">
+                <iframe class="video" src="https://www.youtube.com/embed/MqdHdZKt_qg?si=yl1V5GXJMBoqqA2J" title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+              <div class="video-card js-video-card">
+                <iframe class="video" src="https://www.youtube.com/embed/H0FPUF6B5R0" title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+              <div class="video-card js-video-card">
+                <iframe class="video" src="https://www.youtube.com/embed/EZDn29vxC3E" title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+              <div class="video-card js-video-card">
+                <iframe class="video" src="https://www.youtube.com/embed/YPcslXsI0-0" title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+              <div class="video-card js-video-card">
+                <iframe class="video" src="https://www.youtube.com/embed/nElwhAhPhE0" title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+              <div class="video-card js-video-card">
+                <iframe class="video" src="https://www.youtube.com/embed/JOnHvMzVSfo" title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+              <div class="video-card js-video-card">
+                <iframe class="video" src="https://www.youtube.com/embed/OEMFMy_1cV4" title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+              <div class="video-card js-video-card">
+                <iframe class="video" src="https://www.youtube.com/embed/uljS_qtcYiE" title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+              </div>
+            </div>
+            <div class="arrow-right" id="arrowright-video">
+              <img width="50px" height="auto" src="Images/right_arrow_p.png">
+            </div>
+          </div>
+
+          <div class="content-box js-content-box">
+            <div class="arrow-left" id="arrowleft-pics-desktop">
+              <img width="50px" height="auto" src="Images/left_arrow_p.png">
+            </div>
+            <div class="card-container js-card-container">
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-1.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-1.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-1.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-2.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-2.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-2.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-3.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-3.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-3.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-4.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-4.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-4.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-5.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-5.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-5.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-6.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-6.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-6.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-7.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-7.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-7.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-8.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-8.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-8.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-9.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-9.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-9.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-10.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-10.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-10.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-11.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-11.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-11.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-12.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-13.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-13.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-14.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-14.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-14.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-15.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-15.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-15.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-16.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-16.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-16.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-17.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-17.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-17.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-18.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-18.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-18.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-19.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-19.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-19.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-20.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-20.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-20.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-21.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-21.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-21.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-22.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-22.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-22.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-23.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-23.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-23.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-25.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-25.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-25.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-26.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-26.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/razff_pic-26.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-27.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-27.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raff_pic-27.webp">
+                </picture>
+              </div>
+              <div class="pics js-pics">
+                <picture>
+                  <source srcset="Images/pics/raff_pic-28.webp" type="image/webp">
+                  <source srcset="Images/pics/raff_pic-28.jpg" type="image/jpeg">
+                  <img class="lazy" src="Images/pics/raffx_pic-28.webp">
+                </picture>
+              </div>
+            </div>
+            <div class="arrow-right" id="arrowright-pics-desktop">
+              <img width="50px" height="auto" src="Images/right_arrow_p.png">
+            </div>
+          </div>
+
+          <div class="content-box js-content-box shows-box">
+            <div id="seated-widget">
+              <div id="seated-55fdf2c0" data-artist-id="9406e04d-2499-41fc-a3e7-35e96d83f0ce" data-css-version="2">
+              </div>
+              <script src="https://widget.seated.com/app.js"></script>
+            </div>
+          </div>
+
+          <div class="content-box js-content-box merch-box">
+            <div>Shop opens March 23rd!</div>
+          </div>
+
+
+          <div class="social">
+            <div class="cta">
+              Find me online:
+            </div>
+            <a href="https://open.spotify.com/artist/0tYrHjgdca0ZLPkR4P0eW4?si=VH9BiNNNRcSF8C1aSXLkZQ">
+              <img class="lazy" src="Images/spotify.svg">
+            </a>
+            <a href="https://itunes.apple.com/us/artist/raffaella/1314602477">
+              <img class="lazy" src="Images/apple.svg">
+            </a>
+            <a href="https://soundcloud.com/rafflalala">
+              <img class="lazy" src="Images/soundcloud.svg">
+            </a>
+            <a href="https://www.youtube.com/c/RaffaellaMusic">
+              <img class="lazy" src="Images/youtube.svg">
+            </a>
+            <a href="https://www.facebook.com/rafflalala/">
+              <img class="lazy" src="Images/facebook.svg">
+            </a>
+            <a href="https://www.instagram.com/raffaella">
+              <img class="lazy" src="Images/insta.svg">
+            </a>
+            <a href="https://twitter.com/rafflalala?lang=en">
+              <img class="lazy" src="Images/twitter.svg">
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+    <footer>
+      <div class="social-mobile">
+        <a href="https://open.spotify.com/artist/0tYrHjgdca0ZLPkR4P0eW4?si=VH9BiNNNRcSF8C1aSXLkZQ">
+          <img class="lazy" src="Images/spotify.svg">
+        </a>
+        <a href="https://itunes.apple.com/us/artist/raffaella/1314602477">
+          <img class="lazy" src="Images/apple.svg">
+        </a>
+        <a href="https://soundcloud.com/rafflalala">
+          <img class="lazy" src="Images/soundcloud.svg">
+        </a>
+        <a href="https://www.youtube.com/c/RaffaellaMusic">
+          <img class="lazy" src="Images/youtube.svg">
+        </a>
+        <a href="https://www.facebook.com/rafflalala/">
+          <img class="lazy" src="Images/facebook.svg">
+        </a>
+        <a href="https://www.instagram.com/raffaella">
+          <img class="lazy" src="Images/insta.svg">
+        </a>
+        <a href="https://twitter.com/rafflalala?lang=en">
+          <img class="lazy" src="Images/twitter.svg">
+        </a>
+      </div>
+      <div class="contact-mobile">
+        Contact: <a href="mailto:seth@baileyblues.com">Seth Cummings</a> | <a href="mailto:emily@baileyblues.com">Emily
+          Hicks</a> at Bailey Blues
+        <br>
+        Website designed & developed by <a href="https://www.recyclereality.net/">recycleReality</a>
+      </div>
+    </footer>
+    <div class="contact">
+      Contact: <a href="mailto:seth@baileyblues.com">Seth Cummings</a> | <a href="mailto:emily@baileyblues.com">Emily
+        Hicks</a> at Bailey Blues
+      <br>
+      Website designed & developed by <a href="https://www.recyclereality.net/">recycleReality</a>
+    </div>
+    <script src="Scripts/menu-toggle.js"></script>
+    <script>
+      var width = window.innerWidth
+        || document.documentElement.clientWidth
+        || document.body.clientWidth;
+
+      if (width < 700) {
+        document.write('<script src="Scripts/mobile-toggle.js"><\/script>');
+      }
+    </script>
+  </div>
+</body>
+
+</html>
