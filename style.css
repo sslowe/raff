@@ -23,7 +23,7 @@ body {
 }
 
 body {
-  background-color: var(--yellow);
+  background-color: #CBDDEB;
   font-family: Slime-Box;
   color: var(--blue);
   height: 100%;
@@ -525,9 +525,7 @@ button.gallery-control:focus-visible {
   }
 
   body {
-    background-image: url("Images/mobile_background.webp");
-    background-image: -webkit-image-set(url("Images/mobile_background.webp"));
-    background-image: image-set(url("Images/mobile_background.png"));
+    background-image: url("Images/background/Raffaella-background.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
