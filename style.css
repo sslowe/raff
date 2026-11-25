@@ -738,7 +738,7 @@ button.gallery-control:focus-visible {
     margin: 0 1rem;
     padding: 6px 10px;
     border-radius: 7px;
-    background: var(--yellow);
+    /* background: var(--yellow); */
   }
 
   .contact-mobile a {
